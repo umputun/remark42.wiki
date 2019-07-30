@@ -44,3 +44,5 @@ server {
   return      301 https://remark42.example.com$request_uri;
 }
 ```
+
+note: `proxy_pass` points to internal DNS name `remark42` and expected to run from the same compose. If nginx runs outside of compose the real IP (or docker's bridge IP) should be used
